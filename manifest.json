@@ -1,0 +1,16 @@
+{
+  "manifest_version": 3,
+  "name": "Thread PagerDuty Notifier",
+  "version": "1.0",
+  "description": "Triggers an alert when a thread gets 2 or more replies.",
+  "permissions": ["storage"],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "js": ["content.js"]
+    }
+  ]
+}
